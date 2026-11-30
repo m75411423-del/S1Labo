@@ -95,10 +95,10 @@ authForm.addEventListener("submit", async event => {
       const { data, error } = await supabaseClient.auth.signUp({
         email, password: pass,
         options: {
-  data: { full_name: fullName.value.trim() },
-  emailRedirectTo: "https://m75411423-del.github.io/S1Labo/"
+  options: {
+  emailRedirectTo: "https://m75411423-del.github.io/S1Labo/",
+  data: { full_name: fullName.value.trim() }
 }
-});
       if (error) throw error;
       formMessage.textContent = data.session
         ? "Compte créé ! Ton espace est prêt."
