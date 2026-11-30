@@ -1,7 +1,7 @@
 // 1) Crée un projet Supabase, puis colle ici son URL et sa clé anon publique.
 // Ne mets JAMAIS une clé service_role ou un mot de passe dans ce fichier.
-const SUPABASE_URL = https://lgyurektksbfacynijyi.supabase.co;
-const SUPABASE_ANON_KEY = "VOTRE_CLE_ANON_PUBLIQUE";
+const SUPABASE_URL = "https://lgyurektksbfacynijyi.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_Dlb0157hI9WRPS3DOS5Mqg_O1YMtK1T";
 
 const configured = SUPABASE_URL.startsWith("https://") &&
   !SUPABASE_URL.includes("VOTRE-PROJET") &&
