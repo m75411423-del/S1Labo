@@ -98,7 +98,7 @@ authForm.addEventListener("submit", async event => {
   emailRedirectTo: "https://m75411423-del.github.io/S1Labo/",
   data: { full_name: fullName.value.trim() }
 }
-      if (error) throw error;
+      });if (error) throw error;
       formMessage.textContent = data.session
         ? "Compte créé ! Ton espace est prêt."
         : "Compte créé. Vérifie ta boîte e-mail pour confirmer ton inscription.";
