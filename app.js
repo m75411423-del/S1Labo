@@ -95,7 +95,6 @@ authForm.addEventListener("submit", async event => {
       const { data, error } = await supabaseClient.auth.signUp({
         email, password: pass,
         options: {
-  options: {
   emailRedirectTo: "https://m75411423-del.github.io/S1Labo/",
   data: { full_name: fullName.value.trim() }
 }
